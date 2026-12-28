@@ -7,7 +7,7 @@ Controller support for using Dashpanels modules directly in the world.
 - Minecraft 1.21.1
 - NeoForge 21.1+
 - Dashpanels 2.0+
-- Controlify 2.0.3 for Minecraft 1.21.1
+- Controlify 3.0.1 LTS for Minecraft 1.21.1
 
 ## Controls
 
