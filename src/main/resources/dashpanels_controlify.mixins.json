@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "io.github.legendsfo.dashpanelscontrolify.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "EntityTurnMixin",
+    "MinecraftTickMixin",
+    "KeyMappingEmulationOutputMixin",
+    "accessor.ModuleHoldInteractionAccessor",
+    "accessor.ModuleHoldInteractionManagerAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
